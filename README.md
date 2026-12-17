@@ -6,3 +6,4 @@ Bu depoda derslerimde ve kendi geliştirdiğim projelerde yeni öğrendiğim tek
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 17.12.2026 | Açısal Momentumun Korunumu | [fizik/acisal-momentum.md](fizik/acisal-momentum.md) |
